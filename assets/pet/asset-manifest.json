@@ -1,0 +1,19 @@
+{
+  "pet_id": "zhengyin",
+  "sprite_version_number": 2,
+  "atlas": {
+    "format": "WEBP",
+    "width": 1536,
+    "height": 2288,
+    "columns": 8,
+    "rows": 11
+  },
+  "files": {
+    "pet.json": {
+      "sha256": "09294d60646875e6626f48089d4c260353c9f303aea9795fbd28ea99eb0d23bf"
+    },
+    "spritesheet.webp": {
+      "sha256": "91d062448f9f8ac65d2da324a4954b7e139a2310876611f0cd4339a9f1d0e356"
+    }
+  }
+}

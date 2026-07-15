@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install Zhengyin Pet"
+  short_description: "Install the official Zhengyin Codex pet"
+  default_prompt: "Use $install-zhengyin-pet to install the Zhengyin Codex pet."
